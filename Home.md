@@ -6,7 +6,6 @@ Welcome to the PyroNear wiki!
 - Edit locally your setup.py with version, and archive URL
 - Then build the wheel and upload to pypi
 ```
-export BUILD_VERSION='X.Y.Z'
-python setup.py sdist bdist_wheel
+BUILD_VERSION='X.Y.Z' python setup.py sdist bdist_wheel
 twine upload dist/*
 ```
