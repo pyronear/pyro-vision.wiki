@@ -27,6 +27,7 @@ BUILD_CAFFE2=0
 
 Finally
 ```
+export BUILD_VERSION='<YOUR_VERSION>'
 python3 setup.py bdist_wheel
 ```
 
