@@ -32,4 +32,15 @@ python3 setup.py bdist_wheel
 ```
 
 ## Torchvision
-Coming soon
+Install all dependencies
+```
+git clone https://github.com/pytorch/vision
+cd vision
+```
+
+Build it
+```
+export BUILD_VERSION='<YOUR_VERSION>'
+export NO_FFMPEG=True
+python3 setup.py bdist_wheel
+```
