@@ -8,5 +8,6 @@ Welcome to the PyroNear wiki!
 ```
 rm -r dist/*
 BUILD_VERSION='X.Y.Z' python setup.py sdist bdist_wheel
+twine check dist/*
 twine upload dist/*
 ```
